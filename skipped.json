@@ -17,5 +17,6 @@
   "0.0.7": "The author published no browser build for this release.",
   "0.0.6": "The author published no browser build for this release.",
   "0.0.5": "The author published no browser build for this release.",
-  "0.0.4": "The author published no browser build for this release."
+  "0.0.4": "The author published no browser build for this release.",
+  "0.0.31": "Left out to stay within our storage limit; we keep a spread of versions."
 }
